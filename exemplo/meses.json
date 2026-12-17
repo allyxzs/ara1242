@@ -1,0 +1,57 @@
+{
+ "months": [
+  {
+   "month": "2026-07",
+   "spend": 18200,
+   "budget": 20000,
+   "orders": 42,
+   "savings": 1400,
+   "onTimePct": 88
+  },
+  {
+   "month": "2026-08",
+   "spend": 21400,
+   "budget": 20000,
+   "orders": 47,
+   "savings": 900,
+   "onTimePct": 82
+  },
+  {
+   "month": "2026-09",
+   "spend": 19800,
+   "budget": 20500,
+   "orders": 45,
+   "savings": 1650,
+   "onTimePct": 90
+  },
+  {
+   "month": "2026-10",
+   "spend": 23100,
+   "budget": 21000,
+   "orders": 52,
+   "savings": 1100,
+   "onTimePct": 79
+  },
+  {
+   "month": "2026-11",
+   "spend": 20500,
+   "budget": 21000,
+   "orders": 48,
+   "savings": 1900,
+   "onTimePct": 92
+  },
+  {
+   "month": "2026-12",
+   "spend": 17600,
+   "budget": 20000,
+   "orders": 39,
+   "savings": 2100,
+   "onTimePct": 95
+  }
+ ],
+ "goals": {
+  "savingsGoal": 10000,
+  "onTimeGoalPct": 90,
+  "budgetAdherenceGoalPct": 95
+ }
+}
